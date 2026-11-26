@@ -1,0 +1,14 @@
+# Mobilewright files excluded from Git tracking
+
+# Dependencies
+node_modules/
+
+# Environment & secrets
+.env
+
+# Test artifacts
+/test-results/
+/mobilewright-report/
+
+# Testing apps
+/app

@@ -1,0 +1,19 @@
+{
+  "name": "mobilewright-test-automation-framework",
+  "version": "1.0.0",
+  "private": true,
+  "devDependencies": {
+    "@mobilewright/test": "^0.0.70",
+    "@types/dotenv": "^6.1.1",
+    "@types/node": "^26.6.6",
+    "mobilewright": "^0.0.70",
+    "typescript": "^7.0.2"
+  },
+  "scripts": {
+    "test": "mobilewright test",
+    "wdio:test": "mobilewright test --project=android-redmi-7a-wdio"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10"
+  }
+}
