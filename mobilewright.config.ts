@@ -6,16 +6,6 @@ dotenv.config({ path: path.resolve(__dirname, '.env') });
 
 export default defineConfig({
   testDir: "./tests",
-  // platform: "android",
-  // bundleId: "com.swaglabsmobileapp",
-  // installApps: "/Users/milos/Downloads/Android.SauceLabs.Mobile.Sample.app.2.7.1.apk",
-  // bundleId: "com.wdiodemoapp",
-  // installApps: "/Users/milos/Downloads/android.wdio.native.app.v2.2.0.apk",
-  // bundleId: "io.appium.android.apis",
-  // bundleId: "com.demo.lebyy",
-  // installApps: "/Users/milos/Downloads/ApiDemos-debug (1).apk",
-  // deviceName: /Redmi 7A/,
-  // deviceId: "508864b59906", // vrednost koja se dobija kroz cmd kada ukucamo "adb devices" 
   autoAppLaunch: true,
   timeout: 30000,
   retries: 1,
