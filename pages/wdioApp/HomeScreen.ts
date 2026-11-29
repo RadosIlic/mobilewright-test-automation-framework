@@ -1,38 +1,38 @@
-import {BaseScreen} from './BaseScreen';
+import { BaseScreen } from "./BaseScreen";
 
 export class HomeScreen extends BaseScreen {
-    // locators
-    
-    readonly homeLink = this.screen.getByText('Home');
-    readonly loginLink = this.screen.getByRole('text', { name: 'Login' });
-    readonly formsLink = this.screen.getByRole('text', { name: 'Forms' });
-    readonly swipeLink = this.screen.getByText('Swipe');
-    readonly dragLink = this.screen.getByText('Drag');
-    readonly menuLink = this.screen.getByText('Menu');
+  // locators
 
-    //actions
+  readonly homeLink = this.screen.getByText("Home");
+  readonly loginLink = this.screen.getByRole("text", { name: "Login" });
+  readonly formsLink = this.screen.getByRole("text", { name: "Forms" });
+  readonly swipeLink = this.screen.getByText("Swipe");
+  readonly dragLink = this.screen.getByText("Drag");
+  readonly menuLink = this.screen.getByText("Menu");
 
-    async tapOnHomeLink() {
-        await this.homeLink.tap();
-    }
+  //actions
 
-    async tapOnLoginLink() {
-        await this.loginLink.tap();
-    }
+  async tapOnHomeLink() {
+    await this.homeLink.tap();
+  }
 
-    async tapOnFormsLink() {
-        await this.formsLink.tap();
-    }
+  async tapOnLoginLink() {
+    await this.loginLink.tap();
+  }
 
-    async tapOnSwipeLink() {
-        await this.swipeLink.tap();
-    }
+  async tapOnFormsLink() {
+    await this.formsLink.tap();
+  }
 
-    async tapOnDragLink() {
-        await this.dragLink.tap();
-    }
+  async tapOnSwipeLink() {
+    await this.swipeLink.tap();
+  }
 
-    async tapOnMenuLink() {
-        await this.menuLink.tap();
-    }
+  async tapOnDragLink() {
+    await this.dragLink.tap();
+  }
+
+  async tapOnMenuLink() {
+    await this.menuLink.tap();
+  }
 }
